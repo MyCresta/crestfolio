@@ -14,6 +14,9 @@
     tags         A few short words. Each tag becomes a filter at the top.
     note         Optional small warning, such as "Needs WebGL 2".
     hidden       Optional. true keeps it in the file but off the page.
+    shot         Optional. Leave it out and the deploy takes a screenshot of the
+                 play page by itself. Set a path such as "assets/shots/mine.webp"
+                 to use your own image (640 x 400), or false for no image.
 
   Each project's emblem is generated from its name, so it stays the same
   on every visit. Change the name and the emblem changes with it.

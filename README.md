@@ -28,6 +28,19 @@ entry in the file but off the page. Tags that two or more projects share turn
 into filter buttons automatically. Names are drawn as constellation lettering,
 so short names (about two words) look best.
 
+## Screenshots
+
+Each card shows a screenshot of its project. You don't have to make them: when
+the site deploys, it notices projects without a screenshot, opens their play
+page in a headless browser, and saves a small WebP to `assets/shots/` (about
+20-40 KB each, loaded only when scrolled into view). To retake all of them, run
+the **Deploy to GitHub Pages** workflow by hand from the Actions tab and tick
+**Retake every project screenshot**.
+
+To use your own picture instead, save a 640 x 400 image anywhere in `assets/`
+and set `shot: "assets/your-image.webp"` on the project. To show no picture,
+set `shot: false`.
+
 ## Themes
 
 Four themes live at the top of `site.css` (`nebula`, `aurora`, `comet`,
@@ -39,7 +52,7 @@ script in `<head>`.
 
 ## Performance
 
-- About 46 KB in total (about 14 KB gzipped), four requests, nothing from other sites.
+- About 48 KB of code (about 15 KB gzipped), nothing from other sites. Screenshots load lazily as the visitor scrolls.
 - The stars are drawn once into two small tiles and scrolled with CSS
   transforms, so the browser's compositor moves them and no script runs per frame.
 - The nebula is drawn at a quarter of the screen size and stretched, which blurs it for free.

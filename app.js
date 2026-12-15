@@ -368,6 +368,14 @@
   var ICON_GO = '<svg viewBox="0 0 20 20" aria-hidden="true"><path class="tail" d="M2 15 L10 8"/><circle cx="14" cy="6" r="4" fill="currentColor"/></svg>';
   var ICON_SRC = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4 Q2 10 6 16"/><path d="M14 4 Q18 10 14 16"/><circle cx="10" cy="10" r="1.6" fill="currentColor" stroke="none"/></svg>';
 
+  function slug(s) {
+    return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  }
+  function shotUrl(p) {
+    if (p.shot === false) return "";
+    return p.shot || "assets/shots/" + slug(p.name) + ".webp";
+  }
+
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); }
 
   var projects = (window.PROJECTS || []).filter(function (p) { return p && p.name && p.play && !p.hidden; });
@@ -380,12 +388,21 @@
         '<div class="card-top"><div class="emblem">' + emblem(p.name) + "</div>" +
         '<h2 class="card-name"><span class="sr">' + esc(p.name) + "</span>" +
         '<span aria-hidden="true">' + lettering(p.name, { seed: hash(p.name) + 1, jitter: 0.12, maxChars: 9, unit: 3 }) + "</span></h2></div>" +
+        (shotUrl(p) ? '<a class="shot" href="' + esc(p.play) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(shotUrl(p)) +
+          '" alt="" width="640" height="400" loading="lazy" decoding="async"></a>' : "") +
         '<p class="desc">' + esc(p.description || "") + "</p>" +
         (p.note ? '<p class="note">' + esc(p.note) + "</p>" : "") +
         (tags.length ? '<ul class="tags">' + tags.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" : "") +
         '<div class="actions"><a class="go" href="' + esc(p.play) + '">' + ICON_GO + (p.kind === "play" ? "Play" : "Try it") + "</a>" +
         (p.repo ? '<a class="src" href="' + esc(p.repo) + '">' + ICON_SRC + "Source</a>" : "") + "</div></li>";
     }).join("");
+    // Screenshots fade in once loaded; a missing one quietly removes its frame.
+    grid.addEventListener("load", function (e) {
+      if (e.target.tagName === "IMG") e.target.parentNode.classList.add("ready");
+    }, true);
+    grid.addEventListener("error", function (e) {
+      if (e.target.tagName === "IMG") e.target.parentNode.remove();
+    }, true);
     grid.addEventListener("animationend", function (e) {
       if (e.target.classList && e.target.classList.contains("card") && e.animationName === "rise") e.target.classList.add("on");
     });
