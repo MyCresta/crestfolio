@@ -35,7 +35,8 @@ window.PROJECTS = [
     play: "https://mycresta.github.io/asciidefense/",
     repo: "https://github.com/MyCresta/asciidefense",
     kind: "play",
-    tags: ["game", "tower defense", "roguelike"]
+    tags: ["game", "tower defense", "roguelike"],
+    shotHide: ["dialog"]
   },
   {
     name: "Glasswood",
