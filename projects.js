@@ -1,0 +1,103 @@
+/*
+  The projects shown on the page, in the order they appear.
+
+  To add a project, copy one block, paste it where you want it in the list,
+  and change the values. Fields:
+
+    name         Display name. Drawn as constellation lettering, so keep it short.
+                 Letters A-Z, digits, spaces, - . ' and accented letters work.
+    description  One or two sentences.
+    play         URL of the live, playable or demoable page.
+    repo         URL of the source code (optional).
+    kind         "play" for games and toys, "demo" for everything else.
+                 Sets the main button's label.
+    tags         A few short words. Each tag becomes a filter at the top.
+    note         Optional small warning, such as "Needs WebGL 2".
+    hidden       Optional. true keeps it in the file but off the page.
+
+  Each project's emblem is generated from its name, so it stays the same
+  on every visit. Change the name and the emblem changes with it.
+*/
+window.PROJECTS = [
+  {
+    name: "Last Spire",
+    description: "Defend the Last Spire in an endless, all-ASCII tower defense roguelike.",
+    play: "https://mycresta.github.io/asciidefense/",
+    repo: "https://github.com/MyCresta/asciidefense",
+    kind: "play",
+    tags: ["game", "tower defense", "roguelike"]
+  },
+  {
+    name: "Glasswood",
+    description: "A cosy tower defence inside a terrarium globe on a candle-lit desk.",
+    play: "https://mycresta.github.io/glasswood/",
+    repo: "https://github.com/MyCresta/glasswood",
+    kind: "play",
+    tags: ["game", "tower defense"]
+  },
+  {
+    name: "Marbly",
+    description: "A physics marble run on a cozy desk. Glass, steel, brass, oak and more, sorted by density.",
+    play: "https://mycresta.github.io/marbly/",
+    repo: "https://github.com/MyCresta/marbly",
+    kind: "play",
+    tags: ["toy", "physics"]
+  },
+  {
+    name: "Tsujigiri",
+    description: "An illustrated point-and-click mystery for two to four players sharing one screen. Investigate a death in an Edo-period post town.",
+    play: "https://mycresta.github.io/tsujigiri/",
+    repo: "https://github.com/MyCresta/tsujigiri",
+    kind: "play",
+    tags: ["game", "mystery", "co-op"]
+  },
+  {
+    name: "Wanderwild",
+    description: "Walk the real world as a fantasy realm.",
+    play: "https://mycresta.github.io/Wanderwild/",
+    repo: "https://github.com/MyCresta/Wanderwild",
+    kind: "play",
+    tags: ["game", "mobile", "outdoors"]
+  },
+  {
+    name: "Microcosm",
+    description: "A tiny living world under glass. Leave food on the moss for the snail and drag to look around.",
+    play: "https://mycresta.github.io/microcosm/",
+    repo: "https://github.com/MyCresta/microcosm",
+    kind: "play",
+    tags: ["toy", "3d"],
+    note: "Needs WebGL 2"
+  },
+  {
+    name: "Pelagic",
+    description: "Explore a satellite Earth, drain its oceans basin by basin, and follow real drifting buoys.",
+    play: "https://mycresta.github.io/drainearth/",
+    repo: "https://github.com/MyCresta/drainearth",
+    kind: "demo",
+    tags: ["earth", "science", "3d"]
+  },
+  {
+    name: "Human Scale",
+    description: "Interactive 3D comparisons of lifetime consumption, waste and everyday resource use at human scale.",
+    play: "https://mycresta.github.io/humanscaleexplorer/",
+    repo: "https://github.com/MyCresta/humanscaleexplorer",
+    kind: "demo",
+    tags: ["data", "science", "3d"]
+  },
+  {
+    name: "Ballpark",
+    description: "A daily office quiz. Three questions on the big screen, answers on your phone, and the closest guesses win.",
+    play: "https://mycresta.github.io/quizgame/",
+    repo: "https://github.com/MyCresta/quizgame",
+    kind: "play",
+    tags: ["party", "multiplayer"]
+  },
+  {
+    name: "Plänning Påker",
+    description: "Planning poker for estimating developer tasks.",
+    play: "https://mycresta.github.io/guesstimate/",
+    repo: "https://github.com/MyCresta/guesstimate",
+    kind: "demo",
+    tags: ["tool", "multiplayer"]
+  }
+];

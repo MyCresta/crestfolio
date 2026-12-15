@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="nebula">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyCresta · things to play with</title>
+<meta name="description" content="Games, toys and experiments by MyCresta that you can open and play right now.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#16112b">
+<script>
+  /* Pick the theme before first paint so there is no flash. */
+  (function () {
+    var t = ["nebula", "aurora", "comet", "candy"], s = null;
+    try { s = localStorage.getItem("crest-theme"); } catch (e) {}
+    if (t.indexOf(s) < 0) s = t[Math.floor(Math.random() * t.length)];
+    document.documentElement.setAttribute("data-theme", s);
+  })();
+</script>
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ff7a6b'/%3E%3Cellipse cx='16' cy='16' rx='15' ry='5' fill='none' stroke='%23c9b6ff' stroke-width='2' transform='rotate(-24 16 16)'/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <canvas class="neb" id="neb"></canvas>
+  <canvas class="neb neb-next" id="nebNext"></canvas>
+  <div class="parallax" data-depth="10"><div class="stars stars-far" id="starsFar"></div></div>
+  <div class="parallax" data-depth="26"><div class="stars stars-near" id="starsNear"></div><div class="twinkles" id="twinkles"></div></div>
+  <div class="fx" id="fx"></div>
+</div>
+
+<header class="top">
+  <a class="mark" href="./" aria-label="MyCresta, home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle class="mark-planet" cx="20" cy="20" r="8"/><ellipse class="mark-ring" cx="20" cy="20" rx="17" ry="6" transform="rotate(-24 20 20)"/><circle class="mark-moon" cx="35" cy="12" r="2"/></svg>
+  </a>
+  <div class="switcher" role="radiogroup" aria-label="Colour theme" id="switcher">
+    <span class="switcher-orbit" aria-hidden="true"></span>
+    <span class="switcher-cursor" id="switcherCursor" aria-hidden="true"></span>
+    <button type="button" role="radio" class="planet p-nebula" data-theme-pick="nebula" aria-label="Nebula theme"><i></i></button>
+    <button type="button" role="radio" class="planet p-aurora" data-theme-pick="aurora" aria-label="Aurora theme"><i></i></button>
+    <button type="button" role="radio" class="planet p-comet" data-theme-pick="comet" aria-label="Comet theme"><i></i></button>
+    <button type="button" role="radio" class="planet p-candy" data-theme-pick="candy" aria-label="Candy void theme"><i></i></button>
+    <span class="switcher-name" id="switcherName" aria-live="polite"></span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1 class="title"><span class="sr">MyCresta</span><span class="letters" id="title" data-text="MyCresta" aria-hidden="true"></span></h1>
+    <p class="lede">Games, toys and odd little experiments. <span class="lede-b">All of them run in your browser, so pick a star and poke it.</span></p>
+  </section>
+
+  <nav class="filters" id="filters" aria-label="Filter projects"></nav>
+
+  <ul class="grid" id="grid"></ul>
+  <noscript><p class="noscript">This page draws its sky with a little JavaScript. The projects live at <a href="https://github.com/MyCresta">github.com/MyCresta</a>.</p></noscript>
+</main>
+
+<footer class="foot">
+  <p>
+    <span>Tonight's sky is number <b id="skyNum">0</b>.</span>
+    <button type="button" class="link-btn" id="reshuffle">Draw a new sky</button>
+    <span class="dot" aria-hidden="true"></span>
+    <a href="https://github.com/MyCresta">More on GitHub</a>
+  </p>
+</footer>
+
+<script src="projects.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
