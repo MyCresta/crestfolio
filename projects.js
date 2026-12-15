@@ -19,6 +19,11 @@
                  to use your own image (640 x 400), or false for no image.
     shotWait     Optional. Seconds to wait before the screenshot (default 6),
                  for pages with a long loading screen.
+    shotHide     Optional. CSS selectors of menus or panels to hide in the
+                 screenshot, such as [".menu", "dialog"].
+
+  Screenshots are taken in dark mode. To retake one, delete its file in
+  assets/shots/ and push; the next deploy takes it again.
 
   Each project's emblem is generated from its name, so it stays the same
   on every visit. Change the name and the emblem changes with it.
@@ -38,7 +43,8 @@ window.PROJECTS = [
     play: "https://mycresta.github.io/glasswood/",
     repo: "https://github.com/MyCresta/glasswood",
     kind: "play",
-    tags: ["game", "tower defense"]
+    tags: ["game", "tower defense"],
+    shotHide: ["#overlay"]
   },
   {
     name: "Marbly",
@@ -55,7 +61,8 @@ window.PROJECTS = [
     play: "https://mycresta.github.io/tsujigiri/",
     repo: "https://github.com/MyCresta/tsujigiri",
     kind: "play",
-    tags: ["game", "mystery", "co-op"]
+    tags: ["game", "mystery", "co-op"],
+    shotHide: ["dialog"]
   },
   {
     name: "Wanderwild",
@@ -63,7 +70,8 @@ window.PROJECTS = [
     play: "https://mycresta.github.io/Wanderwild/",
     repo: "https://github.com/MyCresta/Wanderwild",
     kind: "play",
-    tags: ["game", "mobile", "outdoors"]
+    tags: ["game", "mobile", "outdoors"],
+    shotHide: [".sheet", ".sheet-backdrop"]
   },
   {
     name: "Microcosm",
@@ -97,7 +105,9 @@ window.PROJECTS = [
     play: "https://mycresta.github.io/quizgame/",
     repo: "https://github.com/MyCresta/quizgame",
     kind: "play",
-    tags: ["party", "multiplayer"]
+    tags: ["party", "multiplayer"],
+    // Hidden until the quiz can be played away from the office screen.
+    hidden: true
   },
   {
     name: "Plänning Påker",

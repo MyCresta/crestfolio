@@ -31,10 +31,13 @@ if (process.argv.includes("--check")) {
   const { chromium } = require("playwright");
   fs.mkdirSync(outDir, { recursive: true });
   const browser = await chromium.launch({ args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
-  const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+  // Dark colour scheme, so apps that follow the system theme show their dark look.
+  const page = await browser.newPage({ viewport: { width: 1280, height: 800 }, colorScheme: "dark" });
   for (const p of projects) {
     try {
       await page.goto(p.play, { waitUntil: "load", timeout: 45000 });
+      // Hide menus and intro panels that would cover the scene.
+      if (p.shotHide) await page.addStyleTag({ content: [].concat(p.shotHide).join(",") + "{display:none!important}" });
       await page.waitForTimeout((p.shotWait || 6) * 1000); // let intros, loaders and first frames settle
       const png = await page.screenshot({ type: "png", timeout: 90000 });
       // Encode to WebP with the browser itself, so no image library is needed.
