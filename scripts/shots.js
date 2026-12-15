@@ -35,8 +35,8 @@ if (process.argv.includes("--check")) {
   for (const p of projects) {
     try {
       await page.goto(p.play, { waitUntil: "load", timeout: 45000 });
-      await page.waitForTimeout(6000); // let intros, loaders and first frames settle
-      const png = await page.screenshot({ type: "png" });
+      await page.waitForTimeout((p.shotWait || 6) * 1000); // let intros, loaders and first frames settle
+      const png = await page.screenshot({ type: "png", timeout: 90000 });
       // Encode to WebP with the browser itself, so no image library is needed.
       const enc = await browser.newPage();
       const webp = await enc.evaluate(async (b64) => {

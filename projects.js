@@ -17,6 +17,8 @@
     shot         Optional. Leave it out and the deploy takes a screenshot of the
                  play page by itself. Set a path such as "assets/shots/mine.webp"
                  to use your own image (640 x 400), or false for no image.
+    shotWait     Optional. Seconds to wait before the screenshot (default 6),
+                 for pages with a long loading screen.
 
   Each project's emblem is generated from its name, so it stays the same
   on every visit. Change the name and the emblem changes with it.
@@ -44,7 +46,8 @@ window.PROJECTS = [
     play: "https://mycresta.github.io/marbly/",
     repo: "https://github.com/MyCresta/marbly",
     kind: "play",
-    tags: ["toy", "physics"]
+    tags: ["toy", "physics"],
+    shotWait: 20
   },
   {
     name: "Tsujigiri",
@@ -69,7 +72,8 @@ window.PROJECTS = [
     repo: "https://github.com/MyCresta/microcosm",
     kind: "play",
     tags: ["toy", "3d"],
-    note: "Needs WebGL 2"
+    note: "Needs WebGL 2",
+    shotWait: 15
   },
   {
     name: "Pelagic",
