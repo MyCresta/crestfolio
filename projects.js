@@ -30,6 +30,39 @@
 */
 window.PROJECTS = [
   {
+    name: "Body Pong",
+    description: "A 2-player side-by-side webcam arcade featuring Classic Duel Pong (Hand Elevator or Squat & Jump) and Smash Volley net duels, plus an AI bot.",
+    play: "https://mycresta.github.io/body-pong/",
+    repo: "https://github.com/MyCresta/body-pong",
+    kind: "play",
+    tags: ["game", "webcam", "multiplayer"],
+    note: "Webcam or keyboard",
+    shotWait: 8,
+    shotHide: ["#title-overlay", ".pip-panel", ".hud-top"]
+  },
+  {
+    name: "Bullet Time",
+    description: "A Matrix-inspired 3D slow-motion rooftop bullet dodger. Lean and duck past red target rings, graze rounds to charge Focus, and raise both palms to freeze bullets mid-air.",
+    play: "https://mycresta.github.io/bullet-time/",
+    repo: "https://github.com/MyCresta/bullet-time",
+    kind: "play",
+    tags: ["game", "webcam", "3d"],
+    note: "Webcam or WASD keys",
+    shotWait: 8,
+    shotHide: ["#setup-overlay", "#pip-panel", "#hud-top"]
+  },
+  {
+    name: "Maestro",
+    description: "A gaze-focused webcam symphony conductor. Look left, right, or center to spotlight Strings, Woodwinds, Percussion, or Brass and shape pitch, tempo, volume, and tone with your hands.",
+    play: "https://mycresta.github.io/maestro/",
+    repo: "https://github.com/MyCresta/maestro",
+    kind: "demo",
+    tags: ["demo", "webcam", "music"],
+    note: "Webcam or mouse",
+    shotWait: 8,
+    shotHide: [".top-bar", ".guide-card", ".pip-panel"]
+  },
+  {
     name: "Chop Fruity",
     description: "A 3D webcam karate-chop fruit slicer. Slash approaching fruits at any angle with both arms and watch them split cleanly in mid-air.",
     play: "https://mycresta.github.io/chop-fruity/",
