@@ -30,6 +30,38 @@
 */
 window.PROJECTS = [
   {
+    name: "Kabe Pose",
+    description: "A 3D Japanese hole-in-the-wall game show tracked by your webcam. Strike the oncoming foam cutout pose before it knocks you into the splash pool.",
+    play: "https://mycresta.github.io/kabe-pose/",
+    repo: "https://github.com/MyCresta/kabe-pose",
+    kind: "play",
+    tags: ["game", "webcam", "3d"],
+    note: "Webcam or demo keys",
+    shotWait: 8,
+    shotHide: ["#setup-overlay", "#pip-panel"]
+  },
+  {
+    name: "Deadeye Showdown",
+    description: "A Wild West finger-gun quickdraw shooter. Aim with one or two hands on your webcam and yell \"PEW!\" into your mic to outdraw bandits.",
+    play: "https://mycresta.github.io/deadeye-showdown/",
+    repo: "https://github.com/MyCresta/deadeye-showdown",
+    kind: "play",
+    tags: ["game", "webcam"],
+    note: "Webcam + mic, or mouse",
+    shotHide: ["#setup-overlay", "#pip-panel", "#mic-hud"]
+  },
+  {
+    name: "Holo-Museum",
+    description: "A head-tracked 3D holographic gallery hall. Lean left, right, or closer to peer around animated exhibits, and swipe or pinch in mid-air to interact.",
+    play: "https://mycresta.github.io/holo-museum/",
+    repo: "https://github.com/MyCresta/holo-museum",
+    kind: "demo",
+    tags: ["demo", "webcam", "3d"],
+    note: "Webcam or mouse parallax",
+    shotWait: 14,
+    shotHide: [".top-bar", ".plaque-card", ".exhibit-dock", "#pip-panel", "#loader-pill"]
+  },
+  {
     name: "Last Spire",
     description: "Defend the Last Spire in an endless, all-ASCII tower defense roguelike.",
     play: "https://mycresta.github.io/asciidefense/",
