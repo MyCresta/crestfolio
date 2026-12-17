@@ -30,6 +30,17 @@
 */
 window.PROJECTS = [
   {
+    name: "Chop Fruity",
+    description: "A 3D webcam karate-chop fruit slicer. Slash approaching fruits at any angle with both arms and watch them split cleanly in mid-air.",
+    play: "https://mycresta.github.io/chop-fruity/",
+    repo: "https://github.com/MyCresta/chop-fruity",
+    kind: "play",
+    tags: ["game", "webcam", "3d"],
+    note: "Webcam or mouse swipe",
+    shotWait: 8,
+    shotHide: ["#title-banner", "#pip-panel", "#hud-top"]
+  },
+  {
     name: "Kabe Pose",
     description: "A 3D Japanese hole-in-the-wall game show tracked by your webcam. Strike the oncoming foam cutout pose before it knocks you into the splash pool.",
     play: "https://mycresta.github.io/kabe-pose/",
