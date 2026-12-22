@@ -2,12 +2,12 @@
 window.STEAM = {
  "profile": "https://steamcommunity.com/id/Mancomb/myworkshopfiles/",
  "updated": "2026-12-22",
- "total": 6481633,
+ "total": 6481635,
  "mods": [
   {
    "id": "2401575709",
    "name": "AC130 Airstrike",
-   "subs": 1119931
+   "subs": 1119933
   },
   {
    "id": "2412621869",
@@ -42,7 +42,7 @@ window.STEAM = {
   {
    "id": "2965297478",
    "name": "High Tech Drone",
-   "subs": 165486
+   "subs": 165485
   },
   {
    "id": "2401574819",
@@ -52,7 +52,7 @@ window.STEAM = {
   {
    "id": "2400974910",
    "name": "Minigun",
-   "subs": 139976
+   "subs": 139977
   },
   {
    "id": "2401593768",
