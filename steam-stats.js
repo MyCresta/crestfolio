@@ -2,62 +2,62 @@
 window.STEAM = {
  "profile": "https://steamcommunity.com/id/Mancomb/myworkshopfiles/",
  "updated": "2026-12-22",
- "total": 6481635,
+ "total": 6481680,
  "mods": [
   {
    "id": "2401575709",
    "name": "AC130 Airstrike",
-   "subs": 1119933
+   "subs": 1119939
   },
   {
    "id": "2412621869",
    "name": "Hook Shotgun",
-   "subs": 806145
+   "subs": 806151
   },
   {
    "id": "2625710852",
    "name": "Vacuum Cleaner",
-   "subs": 677559
+   "subs": 677558
   },
   {
    "id": "2789549013",
    "name": "Fire Fighter",
-   "subs": 648083
+   "subs": 648080
   },
   {
    "id": "2419814408",
    "name": "Attack Drone",
-   "subs": 602123
+   "subs": 602124
   },
   {
    "id": "2400975518",
    "name": "Dual Miniguns",
-   "subs": 194585
+   "subs": 194587
   },
   {
    "id": "2401593417",
    "name": "Mjölner",
-   "subs": 179512
+   "subs": 179513
   },
   {
    "id": "2965297478",
    "name": "High Tech Drone",
-   "subs": 165485
+   "subs": 165490
   },
   {
    "id": "2401574819",
    "name": "Black Hole",
-   "subs": 150445
+   "subs": 150446
   },
   {
    "id": "2400974910",
    "name": "Minigun",
-   "subs": 139977
+   "subs": 139980
   },
   {
    "id": "2401593768",
    "name": "RPG",
-   "subs": 139319
+   "subs": 139320
   },
   {
    "id": "2401872753",
@@ -67,97 +67,97 @@ window.STEAM = {
   {
    "id": "2408922595",
    "name": "M1 Garand",
-   "subs": 121370
+   "subs": 121371
   },
   {
    "id": "2401589688",
    "name": "Laser Cutter",
-   "subs": 96081
+   "subs": 96082
   },
   {
    "id": "2400745103",
    "name": "AK-47",
-   "subs": 89093
+   "subs": 89094
   },
   {
    "id": "2401873154",
    "name": "Holy Grenade",
-   "subs": 88040
+   "subs": 88041
   },
   {
    "id": "2401577403",
    "name": "Scorpion",
-   "subs": 78553
+   "subs": 78554
   },
   {
    "id": "2401873387",
    "name": "Lightkatana",
-   "subs": 77787
+   "subs": 77788
   },
   {
    "id": "2425682439",
    "name": "Bee Gun",
-   "subs": 59534
+   "subs": 59535
   },
   {
    "id": "2401872968",
    "name": "HADOUKEN!",
-   "subs": 59275
+   "subs": 59276
   },
   {
    "id": "2400731319",
    "name": "Charge Shotgun",
-   "subs": 56437
+   "subs": 56438
   },
   {
    "id": "2401872536",
    "name": "Exploding Star",
-   "subs": 56233
+   "subs": 56234
   },
   {
    "id": "2401591811",
    "name": "Dragonslayer",
-   "subs": 54794
+   "subs": 54795
   },
   {
    "id": "2401577826",
    "name": "AWP",
-   "subs": 53177
+   "subs": 53178
   },
   {
    "id": "2401871948",
    "name": "M249",
-   "subs": 51905
+   "subs": 51906
   },
   {
    "id": "2401871778",
    "name": "Multi Grenade Launcher",
-   "subs": 49294
+   "subs": 49295
   },
   {
    "id": "2401576135",
    "name": "Magic Bag",
-   "subs": 49093
+   "subs": 49094
   },
   {
    "id": "2401591426",
    "name": ".500 Magnum",
-   "subs": 48702
+   "subs": 48703
   },
   {
    "id": "2401590057",
    "name": "SCAR-20",
-   "subs": 46753
+   "subs": 46754
   },
   {
    "id": "2401872336",
    "name": "Desert Eagle",
-   "subs": 46567
+   "subs": 46568
   },
   {
    "id": "2401576949",
    "name": "Dual Berettas",
-   "subs": 44464
+   "subs": 44465
   },
   {
    "id": "2761801600",
@@ -167,22 +167,22 @@ window.STEAM = {
   {
    "id": "2401590758",
    "name": "M4A1",
-   "subs": 41870
+   "subs": 41871
   },
   {
    "id": "2401871551",
    "name": "P90",
-   "subs": 38444
+   "subs": 38445
   },
   {
    "id": "2401871202",
    "name": "Nova Shotgun",
-   "subs": 36464
+   "subs": 36466
   },
   {
    "id": "2401591104",
    "name": "SG553",
-   "subs": 34106
+   "subs": 34107
   },
   {
    "id": "2407974938",
@@ -202,7 +202,7 @@ window.STEAM = {
   {
    "id": "3772801433",
    "name": "Human Cannonball",
-   "subs": 13436
+   "subs": 13435
   },
   {
    "id": "2413805067",
