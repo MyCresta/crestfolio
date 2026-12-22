@@ -452,7 +452,7 @@
       '<h2 class="steam-total"><span class="sr">' + num(s.total) + " Steam Workshop subscribers</span>" +
       '<span aria-hidden="true">' + lettering(num(s.total), { seed: hash("steam"), jitter: 0.12 }) + "</span></h2>" +
       '<p class="steam-label" aria-hidden="true">Steam mod subscribers</p>' +
-      '<p class="steam-made">Mostly handmade, with a little AI help on some newer updates.</p>' +
+      '<p class="steam-made">Mostly handmade, with some AI assistance on newer updates.</p>' +
       '<ul class="steam-list" tabindex="0" aria-label="Subscribers per mod">' + s.mods.map(function (m) {
         var size = (3 + 11 * Math.sqrt(m.subs) / top).toFixed(1);
         return '<li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=' + esc(m.id) + '">' +
