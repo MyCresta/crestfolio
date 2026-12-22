@@ -81,6 +81,7 @@
     "9": [[4,3,1,3,0,2,0,1,1,0,3,0,4,1,4,5,3,6,1,6]],
     "-": [[1,3,3,3]],
     ".": [[2,6]],
+    ",": [[2,5.6,1.3,7.2]],
     "'": [[2,0,2,1.4]],
     "!": [[2,0,2,4],[2,6]],
     "?": [[0,1,1,0,3,0,4,1,4,2,2,3,2,4],[2,6]],
@@ -438,6 +439,28 @@
     });
   }
 
+  /* ---------- Steam Workshop box ----------
+     Numbers come from steam-stats.js, which a daily workflow rewrites.
+     Each mod is a star, and the more subscribers it has the bigger it shines. */
+  function renderSteam() {
+    var s = window.STEAM, box = $("steam");
+    if (!s || !s.mods || !s.mods.length) return;
+    var num = function (n) { return n.toLocaleString("en-US"); };
+    var top = Math.sqrt(s.mods[0].subs) || 1;
+    var day = new Date(s.updated + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+    box.innerHTML =
+      '<h2 class="steam-total"><span class="sr">' + num(s.total) + " Steam Workshop subscribers</span>" +
+      '<span aria-hidden="true">' + lettering(num(s.total), { seed: hash("steam"), jitter: 0.12 }) + "</span></h2>" +
+      '<p class="steam-label" aria-hidden="true">Steam mod subscribers</p>' +
+      '<ul class="steam-list" tabindex="0" aria-label="Subscribers per mod">' + s.mods.map(function (m) {
+        var size = (3 + 11 * Math.sqrt(m.subs) / top).toFixed(1);
+        return '<li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=' + esc(m.id) + '">' +
+          '<i style="--s:' + size + 'px"></i><span class="steam-name">' + esc(m.name) + "</span><b>" + num(m.subs) + "</b></a></li>";
+      }).join("") + "</ul>" +
+      '<p class="steam-foot"><a href="' + esc(s.profile) + '">' + s.mods.length + " mods on Steam</a><span>" + day + "</span></p>";
+    box.hidden = false;
+  }
+
   /* ---------- Playful bits ---------- */
   var fx = $("fx");
 
@@ -491,6 +514,7 @@
   $("title").innerHTML = lettering($("title").getAttribute("data-text"), { seed: skySeed, jitter: 0.22 });
   drawSky();
   markSwitcher();
+  renderSteam();
   renderProjects();
   renderFilters();
 

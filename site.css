@@ -151,6 +151,39 @@ main { width: min(1160px, 100% - 2 * clamp(16px, 4vw, 48px)); margin: 0 auto; }
 .lede { margin: 26px 0 0; max-width: 34em; font-size: clamp(17px, 2.1vw, 21px); color: var(--txt); }
 .lede-b { color: var(--dim); }
 
+/* ---------- Steam Workshop box ---------- */
+.steam {
+  margin-top: 28px; padding: 16px 8px 12px 18px; border-radius: 34px 8px 34px 8px;
+  background: color-mix(in srgb, var(--ink2) 82%, transparent);
+  border: 1px solid color-mix(in srgb, var(--a2) 16%, transparent);
+}
+.steam[hidden] { display: none; }
+.steam-total { margin: 0; font-size: 1rem; line-height: 0; }
+.steam-total svg { display: block; height: 44px; width: auto; max-width: calc(100% - 10px); overflow: visible; }
+.steam-total .cl-line { stroke-width: .6; }
+.steam-label { margin: 6px 0 10px; font-size: 14px; color: var(--dim); }
+.steam-list {
+  list-style: none; margin: 0; padding: 0 10px 0 0; max-height: 196px; overflow-y: auto;
+  scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--a2) 45%, transparent) transparent;
+}
+.steam-list a { display: flex; align-items: center; gap: 8px; padding: 4px 0; font-size: 14px; text-decoration: none; }
+.steam-list i { flex: none; width: 16px; display: grid; place-items: center; }
+.steam-list i::before { content: ""; width: var(--s); height: var(--s); border-radius: 50%; background: var(--a2); }
+.steam-list li:nth-child(-n+3) i::before { background: var(--a1); }
+.steam-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.steam-list b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--a2); }
+.steam-list a:hover .steam-name { color: var(--a1); }
+.steam-list a:focus-visible { outline-offset: -2px; }
+.steam-foot { display: flex; justify-content: space-between; gap: 12px; margin: 10px 10px 0 0; font-size: 13px; color: var(--dim); }
+.steam-foot a { color: var(--a2); text-decoration: none; border-bottom: 1px dashed color-mix(in srgb, var(--a2) 50%, transparent); }
+
+/* With room to spare, the box sits in the top right corner beside the title. */
+@media (min-width: 860px) {
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; grid-template-rows: auto 1fr; column-gap: 48px; padding-top: 28px; }
+  .title { padding-top: clamp(0px, 5vh, 50px); }
+  .steam { grid-column: 2; grid-row: 1 / 3; margin: 0; align-self: start; }
+}
+
 /* Constellation lettering */
 .cl-line { fill: none; stroke: var(--a2); stroke-linecap: round; stroke-linejoin: round; }
 .cl-star { fill: var(--txt); }

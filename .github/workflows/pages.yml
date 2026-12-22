@@ -58,7 +58,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp index.html site.css app.js projects.js _site/
+          cp index.html site.css app.js projects.js steam-stats.js _site/
           [ -d assets ] && cp -r assets _site/ || true
       - uses: actions/upload-pages-artifact@v4
         with:

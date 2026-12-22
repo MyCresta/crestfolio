@@ -41,6 +41,15 @@ To use your own picture instead, save a 640 x 400 image anywhere in `assets/`
 and set `shot: "assets/your-image.webp"` on the project. To show no picture,
 set `shot: false`.
 
+## Steam Workshop box
+
+The box in the top right corner reads `steam-stats.js`: the total of current
+subscribers and every public mod on the Steam profile. The **Update Steam
+stats** workflow rewrites that file once a day by running `scripts/steam.js`,
+then redeploys. If Steam doesn't answer, the old numbers stay. To refresh right
+away, run the workflow by hand from the Actions tab. To use another profile,
+change `PROFILE` at the top of the script.
+
 ## Themes
 
 Four themes live at the top of `site.css` (`nebula`, `aurora`, `comet`,
