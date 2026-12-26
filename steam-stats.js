@@ -1,128 +1,128 @@
 /* Written by scripts/steam.js. Changes made by hand are overwritten. */
 window.STEAM = {
  "profile": "https://steamcommunity.com/id/Mancomb/myworkshopfiles/",
- "updated": "2026-12-25",
- "total": 6486307,
+ "updated": "2026-12-26",
+ "total": 6489400,
  "mods": [
   {
    "id": "2401575709",
    "name": "AC130 Airstrike",
-   "subs": 1121231
+   "subs": 1122060
   },
   {
    "id": "2412621869",
    "name": "Hook Shotgun",
-   "subs": 807034
+   "subs": 807547
   },
   {
    "id": "2625710852",
    "name": "Vacuum Cleaner",
-   "subs": 678255
+   "subs": 678664
   },
   {
    "id": "2789549013",
    "name": "Fire Fighter",
-   "subs": 648613
+   "subs": 648917
   },
   {
    "id": "2419814408",
    "name": "Attack Drone",
-   "subs": 602451
+   "subs": 602687
   },
   {
    "id": "2400975518",
    "name": "Dual Miniguns",
-   "subs": 194613
+   "subs": 194654
   },
   {
    "id": "2401593417",
    "name": "Mjölner",
-   "subs": 179464
+   "subs": 179463
   },
   {
    "id": "2965297478",
    "name": "High Tech Drone",
-   "subs": 166868
+   "subs": 167545
   },
   {
    "id": "2401574819",
    "name": "Black Hole",
-   "subs": 150419
+   "subs": 150414
   },
   {
    "id": "2400974910",
    "name": "Minigun",
-   "subs": 139957
+   "subs": 139961
   },
   {
    "id": "2401593768",
    "name": "RPG",
-   "subs": 139297
+   "subs": 139327
   },
   {
    "id": "2401872753",
    "name": "Guided Missile",
-   "subs": 138332
+   "subs": 138333
   },
   {
    "id": "2408922595",
    "name": "M1 Garand",
-   "subs": 121305
+   "subs": 121308
   },
   {
    "id": "2401589688",
    "name": "Laser Cutter",
-   "subs": 96071
+   "subs": 96061
   },
   {
    "id": "2400745103",
    "name": "AK-47",
-   "subs": 89060
+   "subs": 89062
   },
   {
    "id": "2401873154",
    "name": "Holy Grenade",
-   "subs": 88007
+   "subs": 87998
   },
   {
    "id": "2401577403",
    "name": "Scorpion",
-   "subs": 78551
+   "subs": 78544
   },
   {
    "id": "2401873387",
    "name": "Lightkatana",
-   "subs": 77768
+   "subs": 77775
   },
   {
    "id": "2425682439",
    "name": "Bee Gun",
-   "subs": 59508
+   "subs": 59511
   },
   {
    "id": "2401872968",
    "name": "HADOUKEN!",
-   "subs": 59263
+   "subs": 59265
   },
   {
    "id": "2400731319",
    "name": "Charge Shotgun",
-   "subs": 56415
+   "subs": 56412
   },
   {
    "id": "2401872536",
    "name": "Exploding Star",
-   "subs": 56213
+   "subs": 56208
   },
   {
    "id": "2401591811",
    "name": "Dragonslayer",
-   "subs": 54780
+   "subs": 54779
   },
   {
    "id": "2401577826",
    "name": "AWP",
-   "subs": 53162
+   "subs": 53161
   },
   {
    "id": "2401871948",
@@ -132,67 +132,67 @@ window.STEAM = {
   {
    "id": "2401871778",
    "name": "Multi Grenade Launcher",
-   "subs": 49271
+   "subs": 49270
   },
   {
    "id": "2401576135",
    "name": "Magic Bag",
-   "subs": 49083
+   "subs": 49084
   },
   {
    "id": "2401591426",
    "name": ".500 Magnum",
-   "subs": 48684
+   "subs": 48686
   },
   {
    "id": "2401590057",
    "name": "SCAR-20",
-   "subs": 46731
+   "subs": 46732
   },
   {
    "id": "2401872336",
    "name": "Desert Eagle",
-   "subs": 46551
+   "subs": 46548
   },
   {
    "id": "2401576949",
    "name": "Dual Berettas",
-   "subs": 44446
+   "subs": 44449
   },
   {
    "id": "2761801600",
    "name": "Flood Mod",
-   "subs": 43296
+   "subs": 43302
   },
   {
    "id": "2401590758",
    "name": "M4A1",
-   "subs": 41852
+   "subs": 41853
   },
   {
    "id": "2401871551",
    "name": "P90",
-   "subs": 38430
+   "subs": 38432
   },
   {
    "id": "2401871202",
    "name": "Nova Shotgun",
-   "subs": 36458
+   "subs": 36454
   },
   {
    "id": "2401591104",
    "name": "SG553",
-   "subs": 34096
+   "subs": 34097
   },
   {
    "id": "2407974938",
    "name": "ARCHIVE | M202 (OUTDATED)",
-   "subs": 23272
+   "subs": 23271
   },
   {
    "id": "2678740215",
    "name": "Level Menu",
-   "subs": 20401
+   "subs": 20403
   },
   {
    "id": "2412114044",
@@ -202,27 +202,27 @@ window.STEAM = {
   {
    "id": "3772801433",
    "name": "Human Cannonball",
-   "subs": 13599
+   "subs": 13666
   },
   {
    "id": "2413805067",
    "name": "Cannonball Minigame",
-   "subs": 12736
+   "subs": 12734
   },
   {
    "id": "2418703696",
    "name": "Everything Unbreakable",
-   "subs": 4946
+   "subs": 4942
   },
   {
    "id": "2407986360",
    "name": "Crestas Crazy Trucks",
-   "subs": 3883
+   "subs": 3882
   },
   {
    "id": "2753875784",
    "name": "Crestas Vehicles (spawnable and scripted)",
-   "subs": 3344
+   "subs": 3342
   },
   {
    "id": "2690797279",
@@ -232,7 +232,7 @@ window.STEAM = {
   {
    "id": "3773470788",
    "name": "[THL] Teardown Hockey League",
-   "subs": 363
+   "subs": 369
   },
   {
    "id": "3777144704",
